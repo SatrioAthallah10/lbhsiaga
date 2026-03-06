@@ -1,0 +1,113 @@
+﻿Analyzing Flutter...                                            
+
+  error - Target of URI hasn't been generated: 'package:driver_delivery_app/data/datasources/remote/api_client.g.dart' - lib\data\datasources\remote\api_client.dart:9:6 - uri_has_not_been_generated
+  error - The name '_ApiClient' isn't a type and can't be used in a redirected constructor - lib\data\datasources\remote\api_client.dart:13:50 - redirect_to_non_class
+  error - Target of URI hasn't been generated: 'package:driver_delivery_app/data/models/local/auth_session_hive_model.g.dart' - lib\data\models\local\auth_session_hive_model.dart:3:6 - uri_has_not_been_generated
+  error - Target of URI hasn't been generated: 'package:driver_delivery_app/data/models/local/driver_hive_model.g.dart' - lib\data\models\local\driver_hive_model.dart:4:6 - uri_has_not_been_generated
+  error - Target of URI hasn't been generated: 'package:driver_delivery_app/data/models/local/order_hive_model.g.dart' - lib\data\models\local\order_hive_model.dart:4:6 - uri_has_not_been_generated
+  error - Target of URI hasn't been generated: 'package:driver_delivery_app/data/models/remote/auth_dto.g.dart' - lib\data\models\remote\auth_dto.dart:3:6 - uri_has_not_been_generated
+  error - The method '_$AuthRequestDtoToJson' isn't defined for the type 'AuthRequestDto' - lib\data\models\remote\auth_dto.dart:15:36 - undefined_method
+  error - The method '_$AuthResponseDtoFromJson' isn't defined for the type 'AuthResponseDto' - lib\data\models\remote\auth_dto.dart:33:7 - undefined_method
+  error - Target of URI hasn't been generated: 'package:driver_delivery_app/data/models/remote/driver_dto.g.dart' - lib\data\models\remote\driver_dto.dart:4:6 - uri_has_not_been_generated
+  error - The method '_$DriverDtoFromJson' isn't defined for the type 'DriverDto' - lib\data\models\remote\driver_dto.dart:53:7 - undefined_method
+  error - Target of URI hasn't been generated: 'package:driver_delivery_app/data/models/remote/order_dto.g.dart' - lib\data\models\remote\order_dto.dart:4:6 - uri_has_not_been_generated
+  error - The method '_$OrderDtoFromJson' isn't defined for the type 'OrderDto' - lib\data\models\remote\order_dto.dart:72:7 - undefined_method
+  error - The method '_$UpdateOrderStatusRequestToJson' isn't defined for the type 'UpdateOrderStatusRequest' - lib\data\models\remote\order_dto.dart:108:36 - undefined_method
+warning - Unused import: 'package:driver_delivery_app/core/errors/failure.dart' - lib\data\repositories\auth_repository_impl.dart:2:8 - unused_import
+  error - The method 'addCompletedOrder' isn't defined for the type 'OrderHistoryNotifier' - lib\presentation\screens\delivery\delivery_screen.dart:210:63 - undefined_method
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\delivery\delivery_screen.dart:265:40 - deprecated_member_use
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\screens\delivery\delivery_screen.dart:291:24 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\delivery\delivery_screen.dart:292:15 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\delivery\delivery_screen.dart:307:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\delivery\delivery_screen.dart:333:36 - deprecated_member_use
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\screens\delivery\delivery_screen.dart:335:22 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\delivery\delivery_screen.dart:336:13 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\delivery\delivery_screen.dart:355:34 - deprecated_member_use
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\screens\delivery\delivery_screen.dart:357:20 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\delivery\delivery_screen.dart:358:11 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\delivery\delivery_screen.dart:439:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\delivery\delivery_success_screen.dart:93:54 - deprecated_member_use
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\screens\delivery\delivery_success_screen.dart:129:36 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\delivery\delivery_success_screen.dart:130:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\delivery\delivery_success_screen.dart:163:31 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\delivery\delivery_success_screen.dart:252:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\delivery\pickup_confirmation_screen.dart:79:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\earnings\earnings_screen.dart:45:46 - deprecated_member_use
+  error - The getter 'totalEarnings' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\earnings\earnings_screen.dart:60:33 - undefined_getter
+  error - The getter 'todayEarnings' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\earnings\earnings_screen.dart:74:42 - undefined_getter
+  error - The getter 'todayEarnings' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\earnings\earnings_screen.dart:79:44 - undefined_getter
+  error - The getter 'totalDeliveries' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\earnings\earnings_screen.dart:84:39 - undefined_getter
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:186:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:188:20 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\screens\earnings\earnings_screen.dart:191:25 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:192:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:193:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:194:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:195:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:196:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:197:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:198:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:258:20 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\screens\earnings\earnings_screen.dart:259:25 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:260:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:268:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\earnings_screen.dart:275:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\withdraw_earnings_screen.dart:200:17 - prefer_const_constructors
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\earnings\withdraw_earnings_screen.dart:244:19 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\withdraw_earnings_screen.dart:335:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\withdraw_earnings_screen.dart:337:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\withdraw_earnings_screen.dart:343:17 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\earnings\withdraw_earnings_screen.dart:484:11 - prefer_const_constructors
+  error - The method 'where' isn't defined for the type 'AsyncValue' - lib\presentation\screens\history\order_history_screen.dart:29:19 - undefined_method
+  error - Undefined name 'orderStreamServiceProvider' - lib\presentation\screens\home\home_screen.dart:29:16 - undefined_identifier
+warning - The operand can't be 'null', so the condition is always 'false' - lib\presentation\screens\home\home_screen.dart:41:25 - unnecessary_null_comparison
+  error - The getter 'isOnline' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\home\home_screen.dart:41:43 - undefined_getter
+  error - The getter 'name' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\home\home_screen.dart:79:47 - undefined_getter
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\home\home_screen.dart:83:27 - prefer_const_constructors
+  error - The getter 'tier' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\home\home_screen.dart:86:39 - undefined_getter
+  error - The getter 'isOnline' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\home\home_screen.dart:111:38 - undefined_getter
+  error - The getter 'isOnline' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\home\home_screen.dart:119:52 - undefined_getter
+warning - The operand can't be 'null', so the condition is always 'true' - lib\presentation\screens\home\home_screen.dart:127:35 - unnecessary_null_comparison
+  error - The argument type 'AsyncValue<Order?>' can't be assigned to the parameter type 'Order'.  - lib\presentation\screens\home\home_screen.dart:131:30 - argument_type_not_assignable
+  error - The getter 'isOnline' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\home\home_screen.dart:139:30 - undefined_getter
+  error - The getter 'isOnline' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\home\home_screen.dart:142:31 - undefined_getter
+  error - The method 'setOnline' isn't defined for the type 'DriverNotifier' - lib\presentation\screens\home\home_screen.dart:145:59 - undefined_method
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\screens\home\home_screen.dart:184:20 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\home\home_screen.dart:185:11 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\home\home_screen.dart:229:30 - deprecated_member_use
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\screens\home\home_screen.dart:245:32 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\home\home_screen.dart:246:23 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\screens\home\home_screen.dart:273:28 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\home\home_screen.dart:274:19 - prefer_const_constructors
+   info - An uninitialized field should have an explicit type annotation - lib\presentation\screens\home\home_screen.dart:309:9 - prefer_typing_uninitialized_variables
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\home\home_screen.dart:325:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\home\home_screen.dart:345:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\home\home_screen.dart:432:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\home\home_screen.dart:439:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\orders\incoming_order_screen.dart:99:43 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\orders\incoming_order_screen.dart:111:35 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\orders\incoming_order_screen.dart:147:65 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\orders\order_detail_screen.dart:234:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\orders\order_detail_screen.dart:237:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\orders\order_detail_screen.dart:241:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\screens\orders\order_detail_screen.dart:244:20 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\orders\order_detail_screen.dart:255:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\orders\order_detail_screen.dart:283:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\orders\order_detail_screen.dart:302:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\profile\profile_screen.dart:46:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\screens\profile\profile_screen.dart:59:43 - deprecated_member_use
+  error - The getter 'name' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\profile\profile_screen.dart:67:31 - undefined_getter
+  error - The getter 'phone' isn't defined for the type 'AsyncValue<Driver?>' - lib\presentation\screens\profile\profile_screen.dart:71:31 - undefined_getter
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\app_bottom_nav.dart:20:19 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\widgets\app_bottom_nav.dart:25:20 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\app_bottom_nav.dart:26:11 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\driver_status_toggle.dart:27:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\presentation\widgets\driver_status_toggle.dart:49:51 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\presentation\widgets\driver_status_toggle.dart:71:17 - deprecated_member_use
+   info - 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\presentation\widgets\driver_status_toggle.dart:75:36 - deprecated_member_use
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\presentation\widgets\order_card.dart:28:22 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\order_card.dart:29:13 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\presentation\widgets\order_history_tile.dart:92:13 - prefer_const_constructors
+   info - Statements in an if should be enclosed in a block - lib\routes\app_router.dart:56:39 - curly_braces_in_flow_control_structures
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+

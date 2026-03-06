@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vehicle Registration - Delivery App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1c74e9",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111821",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Header -->
+<div class="flex items-center bg-white dark:bg-slate-900 p-4 pb-2 justify-between border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-center cursor-pointer" data-icon="ArrowLeft">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Vehicle Registration</h2>
+</div>
+<!-- Progress Section -->
+<div class="flex flex-col gap-3 p-6 bg-white dark:bg-slate-900">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold leading-normal">Step 3 of 4</p>
+<p class="text-primary text-sm font-bold leading-normal">75% Complete</p>
+</div>
+<div class="rounded-full bg-slate-200 dark:bg-slate-800 h-2 w-full overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 75%;"></div>
+</div>
+</div>
+<!-- Form Section -->
+<div class="flex flex-col gap-6 p-6 max-w-lg mx-auto w-full">
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 flex flex-col gap-5">
+<!-- Vehicle Type Selection -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-bold leading-normal px-1">Vehicle Type</label>
+<div class="relative">
+<select class="form-select flex w-full appearance-none rounded-xl text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 h-14 px-4 focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+<option disabled="" selected="" value="">Select vehicle type</option>
+<option value="motorcycle">Motorcycle / Scooter</option>
+<option value="car">Standard Car</option>
+<option value="van">Van / Delivery Truck</option>
+<option value="bicycle">Bicycle / E-bike</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-slate-500">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+<!-- License Plate -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-bold leading-normal px-1">License Plate</label>
+<input class="form-input flex w-full rounded-xl text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 h-14 px-4 placeholder:text-slate-400 focus:ring-2 focus:ring-primary focus:border-primary transition-all" placeholder="e.g. ABC-1234" type="text"/>
+</div>
+<!-- Brand and Model (Row) -->
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-bold leading-normal px-1">Vehicle Brand</label>
+<input class="form-input flex w-full rounded-xl text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 h-14 px-4 placeholder:text-slate-400 focus:ring-2 focus:ring-primary focus:border-primary transition-all" placeholder="e.g. Honda" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-bold leading-normal px-1">Vehicle Model</label>
+<input class="form-input flex w-full rounded-xl text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 h-14 px-4 placeholder:text-slate-400 focus:ring-2 focus:ring-primary focus:border-primary transition-all" placeholder="e.g. Civic" type="text"/>
+</div>
+</div>
+<!-- Vehicle Color -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-bold leading-normal px-1">Vehicle Color</label>
+<div class="flex flex-wrap gap-3 p-1">
+<button class="size-10 rounded-full border-2 border-primary bg-slate-900 ring-offset-2 ring-primary" title="Black"></button>
+<button class="size-10 rounded-full border border-slate-200 bg-white" title="White"></button>
+<button class="size-10 rounded-full border border-slate-200 bg-slate-400" title="Silver"></button>
+<button class="size-10 rounded-full border border-slate-200 bg-red-600" title="Red"></button>
+<button class="size-10 rounded-full border border-slate-200 bg-blue-600" title="Blue"></button>
+<button class="size-10 rounded-full border border-slate-200 bg-yellow-400" title="Yellow"></button>
+</div>
+</div>
+<!-- Documents Upload Hint -->
+<div class="mt-2 flex items-start gap-3 p-4 bg-primary/10 rounded-lg border border-primary/20">
+<span class="material-symbols-outlined text-primary">info</span>
+<p class="text-sm text-slate-700 dark:text-slate-300">You'll need to upload photos of your vehicle registration documents in the next step.</p>
+</div>
+</div>
+<!-- Action Button -->
+<div class="flex flex-col gap-4 mt-4 pb-12">
+<button class="flex w-full items-center justify-center rounded-xl bg-primary px-4 py-4 text-white text-base font-bold shadow-lg shadow-primary/25 hover:bg-primary/90 transition-all active:scale-[0.98]">
+                    Complete Registration
+                </button>
+<button class="flex w-full items-center justify-center rounded-xl bg-transparent px-4 py-3 text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-primary transition-all">
+                    I'll finish this later
+                </button>
+</div>
+</div>
+<!-- Decorative Element -->
+<div class="fixed bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-20"></div>
+</div>
+</body></html>
